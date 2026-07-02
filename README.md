@@ -77,25 +77,6 @@ The repository includes advanced SQL workflows for:
 
 ---
 
-## Repository Structure
-
-```text
-.
-├── README.md
-├── sql/
-│   ├── infrastructure_analytics.sql
-│   └── api_market_analysis.sql
-│
-├── docs/
-│   ├── api_business_case.pdf
-│   ├── competitor_benchmark.pdf
-│   └── executive_summary.pdf
-│
-└── notebooks/
-    ├── market_sizing.ipynb
-    └── financial_analysis.ipynb
-
-
 | Initiative              | Impact                             |
 | ----------------------- | ---------------------------------- |
 | Infrastructure Projects | 95% on-time tender execution       |
